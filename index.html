@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Doenças Mais Contagiosas</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1584515933487-779824d29309');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.8);
+        }
+
+            header h1 {
+                margin: 0;
+                font-size: 2.3em;
+            }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.8);
+            border-radius: 15px;
+            padding: 15px;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+            .card:hover {
+                transform: scale(1.04);
+            }
+
+        img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.2em;
+        }
+
+        .nivel {
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .btn {
+            background: #00d4ff;
+            color: #000;
+            padding: 8px;
+            border-radius: 6px;
+            text-align: center;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .extra {
+            display: none;
+            margin-top: 10px;
+            background: rgba(255,255,255,0.1);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #40c057;
+            text-decoration: none;
+            }
+
+            a:hover {
+            color: #69db7c;         
+            text-decoration: underline; 
+            }
+    </style>
+
+    <script>
+    function toggleInfo(id) {
+      let el = document.getElementById(id);
+      el.style.display = el.style.display === 'block' ? 'none' : 'block';
+    }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>TOP 10 Doenças Mais Contagiosas da Atualidade</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- COVID -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144">
+            <h2>1. COVID-19</h2>
+            <p class="nivel">🔴 Contágio: Muito Alto</p>
+            <div class="btn" onclick="toggleInfo('i1')">Ver mais</div>
+            <div class="extra" id="i1">
+                <p>A COVID-19 é uma infecção respiratória aguda causada pelo coronavírus SARS-CoV-2, potencialmente grave, de elevada transmissibilidade e de distribuição global. Esse vírus pertence à família Coronaviridae e foi identificado pela primeira vez em 2019.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pelo ar, por meio de gotículas e aerossóis liberados quando uma pessoa infectada fala, tosse ou espirra, podendo se espalhar rapidamente entre as pessoas.</p>
+                <p><b>Curiosidade:</b> O SARS-CoV-2 foi descoberto na cidade de Wuhan, na China, em dezembro de 2019, após casos de pneumonia de causa desconhecida.</p>
+                <p>para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/covid-19">Saiba mais sobre COVID-19</a></p>
+            
+            </div>
+        </div>
+
+
+         
+
+        <!-- GRIPEE -->
+        <div class="card">
+            <img src="https://media.gettyimages.com/id/1387837653/pt/v%C3%ADdeo/woman-sneezing-and-feeling-sick.avif?s=640x640&k=20&c=NEK6IHsEjVorHswSrB1iBpuNOvCiA7V8elrB6wlQVng=">
+            <h2>2. Gripe (Influenza)</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i2')">Ver mais</div>
+            <div class="extra" id="i2">
+                <p>A gripe é uma doença infecciosa causada por vírus do tipo influenza, que afeta principalmente o sistema respiratório (nariz, garganta e pulmões).</p>
+                <p><b>Como ela é transmitida:</b>Ela é transmitida por meio de gotículas liberadas no ar quando uma pessoa infectada tosse, espirra ou fala, além do contato com superfícies contaminadas.</p>
+                <p><b>Curiosidade:</b> O vírus da gripe sofre mutações constantes, por isso a vacina precisa ser atualizada todos os anos.</p>
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/g/gripe-influenza">Saiba mais sobre a Gripe</a></p>
+            </div>
+        </div>
+
+
+
+        
+        <!-- TUBERCULOSE -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2vWWlFvF6kLj738xk8wO3ECbMUK1QsYGHVw&s">
+            <h2>3. Tuberculose</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i3')">Ver mais</div>
+            <div class="extra" id="i3">
+                <p>A tuberculose é uma doença infecciosa causada pela bactéria Mycobacterium tuberculosis, que afeta principalmente os pulmões, mas também pode atingir outras partes do corpo, como ossos, rins e cérebro.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pelo ar, por meio de gotículas liberadas quando uma pessoa infectada tosse, fala ou espirra, sendo mais comum em ambientes fechados e com pouca ventilação..</p>
+                <p><b>Curiosidade:</b> A tuberculose é uma das doenças mais antigas da humanidade e ainda mata milhões todos os anos.</p>
+                
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/t/tuberculose">Saiba mais sobre a Tuberculose</a></p>
+            </div>
+        </div>
+
+        <!-- DENGUE -->
+        <div class="card">
+            <img src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue/dengue/@@govbr.institucional.banner/a3f1722a-8115-42c9-9f7f-51e7966377e5/@@images/9462af88-a21e-4bab-9d41-c3f5392a55bb.png">
+            <h2>4. Dengue</h2>
+            <p class="nivel">🔴 Contágio: Alto </p>
+            <div class="btn" onclick="toggleInfo('i4')">Ver mais</div>
+            <div class="extra" id="i4">
+                <p>A dengue é uma doença infecciosa causada por um vírus transmitido por mosquitos, que afeta o organismo causando febre alta, dores no corpo e pode, em casos graves, levar a complicações sérias.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pela picada do mosquito Aedes aegypti infectado, que costuma se reproduzir em água parada e limpa.</p>
+                <p><b>Curiosidade:</b> Existem quatro tipos diferentes do vírus da dengue, e uma pessoa pode contrair a doença mais de uma vez.</p>            
+
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue">Saiba mais sobre a Dengue</a></p>
+            </div>
+        </div>
+
+        <!-- HIV -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9iEFsEHVWCaKwxDXr1FEQtTZpY33twa0A7w&s">
+            <h2>5. HIV</h2>
+            <p class="nivel">🟡 Contágio: Médio</p>
+            <div class="btn" onclick="toggleInfo('i5')">Ver mais</div>
+            <div class="extra" id="i5">
+                <p>O HIV é um vírus que ataca o sistema imunológico, enfraquecendo as defesas do corpo e podendo levar à AIDS se não for tratado.</p>
+                <p><b>Como ele é transmitido: </b>Ele é transmitido por meio do contato com fluidos corporais contaminados, como sangue, sêmen, secreções vaginais e leite materno, principalmente em relações sexuais desprotegidas, compartilhamento de seringas ou de mãe para filho.</p>
+                <p><b>Curiosidade:</b> Pessoas com HIV podem viver muitos anos com qualidade de vida quando fazem o tratamento corretamente.</p>
+
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/aids/pt-br/assuntos/hiv-aids">Saiba mais sobre a HIV</a></p>
+            </div>
+        </div>
+
+        <!-- HEPATITE B -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsZvnhRp8pfM411n8lzaNT3Qc03yej9VSYEw&s">
+            <h2>6. Hepatite B</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i6')">Ver mais</div>
+            <div class="extra" id="i6">
+                <p>A hepatite B é uma doença infecciosa causada por um vírus que ataca o fígado, podendo provocar inflamação, danos hepáticos e, em casos mais graves, cirrose ou câncer.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pelo contato com sangue e outros fluidos corporais contaminados, como em relações sexuais desprotegidas, compartilhamento de objetos perfurocortantes ou de mãe para filho durante o parto.</p>
+                <p><b>Curiosidade:</b> Existe vacina eficaz contra a hepatite B, sendo uma das principais formas de prevenção da doença.</p>
+
+                                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hepatites-virais/hepatite-b">Saiba mais sobre a Hepatite B</a></p>
+
+            </div>
+        </div>
+
+        <!-- SARAMPO -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0GbOGMcsXdselgiX4nmMxSFnd0kOEK_K_pw&s">
+            <h2>7. Sarampo</h2>
+            <p class="nivel">🔴 Contágio: Extremamente Alto</p>
+            <div class="btn" onclick="toggleInfo('i7')">Ver mais</div>
+            <div class="extra" id="i7">
+                <p>O sarampo é uma doença infecciosa causada por um vírus, caracterizada por febre alta, manchas vermelhas na pele e sintomas respiratórios.</p>
+                <p><b>Como ele é transmitido: </b>Ele é transmitido pelo ar, por meio de gotículas liberadas quando uma pessoa infectada tosse, espirra ou fala, sendo altamente contagioso.</p>
+                <p><b>Curiosidade:</b> O sarampo é uma das doenças mais contagiosas do mundo, mas pode ser prevenido com vacina.</p>
+
+                                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sarampo">Saiba mais sobre o Sarampo</a></p>
+
+            </div>
+        </div>
+
+        <!-- CATAPORA -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbWMMSCsd6acK4H0gajLqsVkpl71ZJr8KFnw&s">
+            <h2>8. Catapora</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i8')">Ver mais</div>
+            <div class="extra" id="i8">
+                <p>A catapora é uma doença infecciosa causada por um vírus, caracterizada por febre e pequenas bolhas na pele que causam coceira.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pelo ar, por meio de gotículas liberadas quando uma pessoa infectada tosse ou espirra, além do contato direto com as lesões na pele.</p>
+                <p><b>Curiosidade:</b> Após ter catapora, o vírus pode permanecer no organismo e causar herpes-zóster (cobreiro) no futuro.</p>
+
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/catapora-varicela">Saiba mais sobre a Catapora</a></p>
+            </div>
+        </div>
+
+        <!-- MALARIA -->
+        <div class="card">
+            <img src="https://www.clinicaredemaissaude.com.br/upload/blog/YWKGe1Gd8rKL4KEqEY0eHKq9Ehcp5PFNvZy5kKAs.jpeg">
+            <h2>9. Malária</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i9')">Ver mais</div>
+            <div class="extra" id="i9">
+                <p>A malária é uma doença infecciosa causada por parasitas do gênero Plasmodium, que afetam o sangue e podem causar febre alta, calafrios e outros sintomas graves.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida pela picada da fêmea do mosquito Anopheles infectado, comum em regiões tropicais e com presença de água parada.</p>
+                <p><b>Curiosidade:</b> A malária é uma das doenças que mais mata no mundo, especialmente em regiões da África.</p>
+
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/malaria">Saiba mais sobre a Malaria</a></p>
+            </div>
+        </div>
+
+        <!-- MENINGITE -->
+        <div class="card">
+            <img src="https://i2-prod.irishmirror.ie/article36443750.ece/ALTERNATES/s1200f/1_GettyImages-2222229505.jpg">
+            <h2>10. Meningite</h2>
+            <p class="nivel">🔴 Contágio: Alto</p>
+            <div class="btn" onclick="toggleInfo('i10')">Ver mais</div>
+            <div class="extra" id="i10">
+                <p>A meningite é uma doença infecciosa que causa inflamação das meninges, as membranas que envolvem o cérebro e a medula espinhal, podendo ser grave.</p>
+                <p><b>Como ela é transmitida: </b>Ela é transmitida por meio de gotículas de saliva ou secreções respiratórias, como ao tossir, espirrar ou compartilhar objetos pessoais.</p>
+                <p><b>Curiosidade:</b> Existem diferentes tipos de meningite, sendo algumas causadas por vírus e outras por bactérias, que são mais graves.</p>
+                                
+                <p>Para mais informações acesse o link: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/meningite">Saiba mais sobre a Meningite</a></p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
